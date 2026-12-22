@@ -1,115 +1,133 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jinu Gong</title>
-    <meta
-      name="description"
-      content="Jinu Gong — Department of Applied AI, Hansung University. TAC Lab (Trustworthy AI and 6G Communications)."
-    />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="avatar.jpeg" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="nav-inner">
-        <a href="/" class="site-title">Jinu Gong</a>
-        <nav class="site-nav">
-          <a href="/" class="active">Home</a>
-          <a href="/publications.html">Publications</a>
-          <a href="/cv.html">CV</a>
-          <a href="/contact.html">Contact</a>
-        </nav>
-      </div>
-    </header>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jinu Gong</title>
+<meta name="description" content="Jinu Gong, Assistant Professor of Applied AI at Hansung University. Trustworthy AI and 6G communications.">
+<meta property="og:title" content="Jinu Gong">
+<meta property="og:description" content="Jinu Gong, Assistant Professor of Applied AI at Hansung University. Trustworthy AI and 6G communications.">
+<meta property="og:image" content="https://jinugong.github.io/avatar.jpeg">
+<link rel="icon" href="avatar.jpeg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="index.html">Jinu Gong</a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="publications.html">Publications</a>
+    <a href="cv.html">CV</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div class="intro">
+    <h1>Jinu Gong</h1>
+    <p>I study how machine learning models can be trained on distributed data, know what they are unsure of, and forget what they should no longer hold.</p>
+    <p class="post">Assistant Professor, Department of Applied Artificial Intelligence, Hansung University</p>
+    <div class="links">
+      <a href="https://scholar.google.com/citations?user=gPl6uq4AAAAJ">Google Scholar</a>
+      <a href="https://github.com/JinuGong">GitHub</a>
+      <a href="https://sites.google.com/view/jinugong">TAC Lab</a>
+      <a href="mailto:jinugong@hansung.kr">Email</a>
+    </div>
+  </div>
+  <div class="sim">
+    <canvas aria-hidden="true"></canvas>
+    <button type="button" aria-pressed="false">Client A</button>
+    <button type="button" aria-pressed="false">Client B</button>
+    <button type="button" aria-pressed="false">Client C</button>
+    <button type="button" aria-pressed="false">Client D</button>
+    <p>Federated unlearning, live: particles approximate a posterior built from four clients’ data. Select a client to make the model forget it.</p>
+  </div>
+</section>
 
-    <main>
-      <section class="hero">
-        <img src="avatar.jpeg" alt="Jinu Gong" class="hero-avatar" />
-        <div class="hero-text">
-          <h1>Jinu Gong</h1>
-          <p class="role">
-            Department of Applied Artificial Intelligence<br />
-            Hansung University, Seoul, Republic of Korea
-          </p>
-          <div class="hero-links">
-            <a
-              href="https://scholar.google.co.kr/citations?user=gPl6uq4AAAAJ&hl=ko&oi=ao"
-              target="_blank"
-              rel="noopener"
-              >Google Scholar</a
-            >
-            <a href="https://github.com/JinuGong" target="_blank" rel="noopener"
-              >GitHub</a
-            >
-            <a
-              href="https://sites.google.com/view/jinugong"
-              target="_blank"
-              rel="noopener"
-              >Lab Site</a
-            >
-          </div>
-        </div>
-      </section>
+<section class="band split about">
+  <img src="avatar.jpeg" alt="Portrait of Jinu Gong" width="413" height="531">
+  <div>
+    <p class="big">I lead the TAC Lab (Trustworthy AI and 6G Communications) at Hansung University, where we work between statistically principled machine learning and next-generation wireless systems.</p>
+    <p>Before joining Hansung in September 2024, I was at Samsung Research’s Next-Generation Communication Research Center. I received my Ph.D. and M.S. in electrical engineering and my B.S. in mathematical sciences from KAIST.</p>
+  </div>
+</section>
 
-      <h2>About</h2>
-      <p>
-        I am a faculty member in the Department of Applied Artificial
-        Intelligence at Hansung University, where I lead the
-        <strong>TAC Lab — Trustworthy AI and 6G Communications</strong>. My
-        research sits at the intersection of trustworthy machine learning and
-        next-generation wireless communications, aiming to make AI systems both
-        statistically principled and practically deployable.
-      </p>
+<section class="band split">
+  <h2>Research</h2>
+  <ul class="rows">
+  <li class="topic"><h3>Bayesian learning and unlearning</h3><div><p>Probabilistic learning that quantifies its own uncertainty. We develop variational and particle-based methods for federated learning, including Forget-SVGD, which removes a client’s contribution from a trained model.</p><a href="publications.html#bayesian">Related papers</a></div></li>
+  <li class="topic"><h3>Federated learning</h3><div><p>Training one model across many clients without sharing their data, with a focus on scalability, communication cost and stability under heterogeneous conditions.</p><a href="publications.html#federated">Related papers</a></div></li>
+  <li class="topic"><h3>Trustworthy AI</h3><div><p>Attacks on distributed learning, such as leakage, poisoning and free-riding, and the robust aggregation, verification and mitigation methods that answer them.</p><a href="publications.html#trustworthy">Related papers</a></div></li>
+  <li class="topic"><h3>6G communications and fading channels</h3><div><p>Closed-form error-rate, capacity and secrecy analysis under composite fading models, and UAV path and movable-antenna optimization for energy-efficient, secure links.</p><a href="publications.html#wireless">Related papers</a></div></li>
+  </ul>
+</section>
 
-      <h2>Research Interests</h2>
-      <ul>
-        <li>
-          <strong>Machine Learning:</strong> machine unlearning, Bayesian
-          learning, federated learning, Kolmogorov–Arnold networks (KANs),
-          explainable AI (XAI)
-        </li>
-        <li>
-          <strong>Wireless Communications:</strong> channel estimation and
-          prediction, performance analysis over fading channels, secure
-          communications
-        </li>
-      </ul>
+<section class="band split">
+  <h2>News</h2>
+  <ul class="rows tight">
+  <li class="dated win"><time datetime="2026-09-01">1 Sep 2026</time><div><strong>NRF Core Research Grant (Type A)</strong>, five years, for research on principled unlearning in large language models</div></li>
+  <li class="dated"><time datetime="2026-04-28">28 Apr 2026</time><div>Paper on residual interference in NOMA systems accepted to IEEE Wireless Communications Letters</div></li>
+  <li class="dated"><time datetime="2026-02-26">26 Feb 2026</time><div>Paper on biomedical time-series synthesis accepted to Computers in Biology and Medicine</div></li>
+  <li class="dated"><time datetime="2026-01-23">23 Jan 2026</time><div>CG-FKAN accepted to IEEE Communications Letters</div></li>
+  <li class="dated"><time datetime="2026-01-01">1 Jan 2026</time><div>Paper on UAV trajectory and movable-antenna beamforming accepted to IEEE Wireless Communications Letters</div></li>
+  <li class="dated win"><time datetime="2025-12-12">12 Dec 2025</time><div><strong>Best Paper Award</strong> at the IEEE BigData 2025 D2ET Workshop, for <a href="https://arxiv.org/abs/2410.23824">a generative AI plugin for robust federated learning</a></div></li>
+  <li class="dated"><time datetime="2025-08-05">5 Aug 2025</time><div>Short paper accepted to CIKM 2025</div></li>
+  <li class="dated"><time datetime="2025-06-18">18 Jun 2025</time><div>Paper accepted to MICCAI 2025</div></li>
+  </ul>
+</section>
 
-      <h2>News</h2>
-      <ul class="news-list">
-        <li>
-          <span class="date">2026</span>
-          <span
-            >Paper accepted to <em>Computers in Biology and Medicine</em> on
-            forecasting-based biomedical time-series synthesis.</span
-          >
-        </li>
-        <li>
-          <span class="date">2026</span>
-          <span
-            >Paper accepted to <em>IEEE Communications Letters</em> (CG-FKAN:
-            Compressed-Grid Federated KAN).</span
-          >
-        </li>
-        <li>
-          <span class="date">2026</span>
-          <span
-            >Paper accepted to <em>IEEE Wireless Communications Letters</em>
-            on UAV trajectory & movable-antenna beamforming.</span
-          >
-        </li>
-        <li>
-          <span class="date">2025</span>
-          <span
-            ><strong>Best Paper Award</strong> at the IEEE BigData 2025 D2ET
-            Workshop for work on trustworthy AI applications.</span
-          >
-        </li>
-      </ul>
-    </main>
+<section class="band split">
+  <h2>Selected papers</h2>
+  <div>
+  <ol class="rows pubs">
+  <li data-t="federated kan">
+    <span class="y">2026</span>
+    <div><h3>CG-FKAN: Compressed-Grid Federated Kolmogorov–Arnold Networks for Communication Constrained Environment</h3><p>S. Yu, Y. Lee, <b>J. Gong</b>, and J. Kang</p><p>IEEE Communications Letters, 2026</p></div>
+    <a class="go" href="https://arxiv.org/abs/2511.01433">arXiv</a>
+  </li>
+  <li data-t="federated">
+    <span class="y">2025</span>
+    <div><h3>Revisit the Stability of Vanilla Federated Learning Under Diverse Conditions</h3><p>Y. Lee, <b>J. Gong</b>, S. Choi, and J. Kang</p><p>International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI), 2025</p></div>
+    <a class="go" href="https://arxiv.org/abs/2502.19849">arXiv</a>
+  </li>
+  <li data-t="federated bayesian">
+    <span class="y">2022</span>
+    <div><h3>Compressed Particle-Based Federated Bayesian Learning and Unlearning</h3><p><b>J. Gong</b>, O. Simeone, and J. Kang</p><p>IEEE Communications Letters, vol. 27, no. 2, pp. 556–560, Nov. 2022</p></div>
+    <a class="go" href="https://arxiv.org/abs/2209.07267">arXiv</a>
+  </li>
+  <li data-t="federated bayesian">
+    <span class="y">2022</span>
+    <div><h3>Forget-SVGD: Particle-Based Bayesian Federated Unlearning</h3><p><b>J. Gong</b>, J. Kang, O. Simeone, and R. Kassab</p><p>IEEE Data Science and Learning Workshop (DSLW), pp. 1–6, 2022</p></div>
+    <a class="go" href="https://arxiv.org/abs/2111.12056">arXiv</a>
+  </li>
+  </ol>
+  <p class="more"><a href="publications.html">All publications and patents</a></p>
+  </div>
+</section>
 
-    <footer class="site-footer">© Jinu Gong</footer>
-  </body>
+<section class="band split">
+  <h2>Funded projects</h2>
+  <ul class="rows">
+  <li class="dated"><span class="when">Sep 2026 to Aug 2031</span><div><h3>Principled unlearning for large language models</h3><p>Limits of residual information, knowledge erasure through structured fine-tuning, and multimodal extension</p></div></li>
+  <li class="dated"><span class="when">Apr 2026 to Dec 2030</span><div><h3>AI-based digital virtual fusion reactor platform</h3><p lang="ko">AI 기반 디지털 가상 핵융합로 플랫폼 개발 사업</p></div></li>
+  </ul>
+</section>
+
+<section class="band split">
+  <h2>Undergraduate researchers</h2>
+  <ul class="people"><li>Seoklea Cho</li><li>Hansol Jeong</li><li>Taeho Seo</li><li>Gyeongrok Moon</li></ul>
+</section>
+</main>
+<footer>
+  <div>
+    <div>
+      <h2>Interested in working on trustworthy AI or wireless communications?</h2>
+      <a class="mail" href="mailto:jinugong@hansung.kr">jinugong@hansung.kr</a>
+    </div>
+    <p>Department of Applied Artificial Intelligence<br>Hansung University, Seoul, Republic of Korea</p>
+    <small>© 2026 Jinu Gong</small>
+  </div>
+</footer>
+<script src="hero.js"></script>
+</body>
 </html>
